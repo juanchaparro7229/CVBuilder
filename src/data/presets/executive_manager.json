@@ -1,0 +1,111 @@
+{
+  "id": "preset-executive-manager",
+  "title": "Director General & COO Ejecutivo",
+  "updatedAt": "2026-08-03T12:00:00.000Z",
+  "personalInfo": {
+    "fullName": "Dra. Elena Rostova Ruiz",
+    "jobTitle": "VP of Global Operations & Growth",
+    "email": "elena.rostova@executive.com",
+    "phone": "+34 612 345 678",
+    "location": "Madrid, España",
+    "website": "https://elenarostova.com",
+    "linkedin": "https://linkedin.com/in/elena-rostova-exec",
+    "github": "",
+    "summary": "Directora de Operaciones con 12+ años liderando transformación digital, escalamiento de ingresos B2B y gestión de equipos multidisciplinarios de más de 120 profesionales. Enfoque estratégico orientado a EBITDA, expansión a nuevos mercados latam/EMEA y metodologías ágiles de negocio.",
+    "photoUrl": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&auto=format&fit=crop&q=80"
+  },
+  "experience": [
+    {
+      "id": "exp-1",
+      "company": "Vanguard Enterprise Solutions",
+      "position": "Vicepresidenta de Operaciones",
+      "location": "Madrid / Londres",
+      "startDate": "2021-04",
+      "endDate": "",
+      "current": true,
+      "description": "Responsabilidad directa sobre P&L de $45M USD y estrategia operativa en 4 países.",
+      "highlights": [
+        "Incrementé el margen operativo en un 28% en 18 meses optimizando la cadena de valor.",
+        "Lideré la adquisición e integración exitosa de dos startups tecnológicas del sector SaaS.",
+        "Reduje la tasa de rotación de talento estratégico del 19% al 4% mediante programas de retención."
+      ]
+    },
+    {
+      "id": "exp-2",
+      "company": "Iberia Global Consulting",
+      "position": "Directora de Estrategia Corporativa",
+      "location": "Barcelona, España",
+      "startDate": "2016-01",
+      "endDate": "2021-03",
+      "current": false,
+      "description": "Consultoría estratégica para empresas Fortune 500 en restructuración operativa.",
+      "highlights": [
+        "Diseñé planes de expansión internacional que generaron $12M USD en nuevos ingresos durante el primer año.",
+        "Implementé KPIs de rendimiento corporativo alineados a metodología OKR."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "id": "edu-1",
+      "institution": "IE Business School",
+      "degree": "Executive Master of Business Administration (EMBA)",
+      "fieldOfStudy": "Alta Dirección de Empresas",
+      "location": "Madrid, España",
+      "startDate": "2018-09",
+      "endDate": "2019-10",
+      "achievements": ["Graduada con Summa Cum Laude", "Presidenta del Consejo de Alumnos MBA"]
+    }
+  ],
+  "skillCategories": [
+    {
+      "id": "cat-1",
+      "name": "Liderazgo & Estrategia",
+      "skills": ["Gestión P&L", "Transformación Digital", "M&A Integration", "Estrategia OKR", "Enterprise Sales"]
+    },
+    {
+      "id": "cat-2",
+      "name": "Operaciones & Finanzas",
+      "skills": ["Optimización de Costos", "Supply Chain", "Gestión de Riesgos", "Gobierno Corporativo"]
+    }
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "id": "cert-1",
+      "title": "Lean Six Sigma Black Belt",
+      "issuer": "Six Sigma Global Institute",
+      "date": "2020-02"
+    }
+  ],
+  "languages": [
+    {
+      "id": "lang-1",
+      "language": "Español",
+      "proficiency": "Nativo"
+    },
+    {
+      "id": "lang-2",
+      "language": "Inglés",
+      "proficiency": "Nativo"
+    },
+    {
+      "id": "lang-3",
+      "language": "Francés",
+      "proficiency": "Intermedio"
+    }
+  ],
+  "customSections": [],
+  "targetJobKeywords": ["Estrategia", "P&L", "Transformación Digital", "Operaciones", "Liderazgo", "EBITDA"],
+  "selectedTemplateId": "executive-elegance",
+  "styleOptions": {
+    "primaryColor": "#1e3a8a",
+    "secondaryColor": "#475569",
+    "textColor": "#0f172a",
+    "backgroundColor": "#ffffff",
+    "fontFamily": "Merriweather",
+    "fontSize": "medium",
+    "spacing": "normal",
+    "showPhoto": true
+  }
+}

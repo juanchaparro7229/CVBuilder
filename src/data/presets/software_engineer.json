@@ -1,0 +1,131 @@
+{
+  "id": "preset-software-engineer",
+  "title": "Ingeniero de Software Senior",
+  "updatedAt": "2026-08-03T12:00:00.000Z",
+  "personalInfo": {
+    "fullName": "Carlos Mendoza Alarcón",
+    "jobTitle": "Senior Full-Stack & Cloud Engineer",
+    "email": "carlos.mendoza@devstudio.io",
+    "phone": "+52 55 8492 1029",
+    "location": "Ciudad de México (Remoto)",
+    "website": "https://carlosmendoza.dev",
+    "linkedin": "https://linkedin.com/in/carlos-mendoza-dev",
+    "github": "https://github.com/carlosmendoza-dev",
+    "summary": "Ingeniero de Software Senior con más de 7 años de experiencia diseñando e implementando arquitecturas distribuidas microservicios y plataformas web de alta disponibilidad. Especializado en React, TypeScript, Node.js y AWS. Apasionado por las mejores prácticas de código limpio, automatización CI/CD y optimización ATS.",
+    "photoUrl": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=400&auto=format&fit=crop&q=80"
+  },
+  "experience": [
+    {
+      "id": "exp-1",
+      "company": "TechScale Global",
+      "position": "Lead Frontend Architect",
+      "location": "Ciudad de México",
+      "startDate": "2023-01",
+      "endDate": "",
+      "current": true,
+      "description": "Liderazgo de un equipo de 8 desarrolladores en la reescritura de la plataforma core B2B.",
+      "highlights": [
+        "Reduje los tiempos de carga inicial (Core Web Vitals) en un 64% migrando a Next.js 14 y arquitectura SSR.",
+        "Diseñé un sistema de componentes UI con TypeScript y Tailwind optimizando la entregabilidad en 3 equipos.",
+        "Implementé pruebas E2E con Playwright incrementando la cobertura de código al 92%."
+      ]
+    },
+    {
+      "id": "exp-2",
+      "company": "Fintech Innovadores",
+      "position": "Senior Backend Developer",
+      "location": "Guadalajara, Jal.",
+      "startDate": "2020-05",
+      "endDate": "2022-12",
+      "current": false,
+      "description": "Desarrollo de servicios de microprocesamiento de pagos seguros con Node.js y Postgres.",
+      "highlights": [
+        "Escalé el throughput de transacciones a más de 15,000 req/sec usando Redis Caching y AWS ECS.",
+        "Integré pasarelas de pago Stripe y Openpay garantizando cumplimiento de normativas PCI-DSS.",
+        "Mentoricé a 4 desarrolladores junior realizando code reviews diarios y workshops de clean code."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "id": "edu-1",
+      "institution": "Instituto Tecnológico y de Estudios Superiores de Monterrey (ITESM)",
+      "degree": "Licenciatura en Ingeniería en Sistemas Computacionales",
+      "fieldOfStudy": "Ciencias de la Computación",
+      "location": "Monterrey, N.L.",
+      "startDate": "2015-08",
+      "endDate": "2019-12",
+      "gpa": "9.4 / 10.0",
+      "achievements": [
+        "Mención de Honor al Rendimiento Académico.",
+        "Primer lugar en Hackathon ITESM 2019 con plataforma de logística IoT."
+      ]
+    }
+  ],
+  "skillCategories": [
+    {
+      "id": "cat-1",
+      "name": "Lenguajes & Frontend",
+      "skills": ["TypeScript", "JavaScript (ES6+)", "React.js", "Next.js", "HTML5/CSS3", "Redux Toolkit", "Tailwind CSS"]
+    },
+    {
+      "id": "cat-2",
+      "name": "Backend & Cloud",
+      "skills": ["Node.js", "Express", "Python", "FastAPI", "PostgreSQL", "MongoDB", "Redis", "Docker", "AWS (S3, Lambda, ECS)"]
+    },
+    {
+      "id": "cat-3",
+      "name": "Herramientas & DevOps",
+      "skills": ["Git", "GitHub Actions", "CI/CD", "Jest", "Playwright", "Webpack", "Vite"]
+    }
+  ],
+  "projects": [
+    {
+      "id": "proj-1",
+      "name": "CloudCV Builder ATS Engine",
+      "description": "Plataforma de generación de CVs interactiva y optimizada para ATS con analizador de palabras clave en tiempo real.",
+      "technologies": ["React", "TypeScript", "Vite", "JSON Engine"],
+      "link": "https://github.com/carlosmendoza-dev/cv-builder",
+      "role": "Creador y Mantedor Principal"
+    }
+  ],
+  "certifications": [
+    {
+      "id": "cert-1",
+      "title": "AWS Certified Solutions Architect – Associate",
+      "issuer": "Amazon Web Services",
+      "date": "2024-03"
+    },
+    {
+      "id": "cert-2",
+      "title": "Professional Scrum Master I (PSM I)",
+      "issuer": "Scrum.org",
+      "date": "2022-11"
+    }
+  ],
+  "languages": [
+    {
+      "id": "lang-1",
+      "language": "Español",
+      "proficiency": "Nativo"
+    },
+    {
+      "id": "lang-2",
+      "language": "Inglés",
+      "proficiency": "Avanzado"
+    }
+  ],
+  "customSections": [],
+  "targetJobKeywords": ["React", "TypeScript", "Node.js", "AWS", "CI/CD", "Microservices", "Docker", "Jest", "Architecture"],
+  "selectedTemplateId": "modern-tech",
+  "styleOptions": {
+    "primaryColor": "#2563eb",
+    "secondaryColor": "#1e293b",
+    "textColor": "#0f172a",
+    "backgroundColor": "#ffffff",
+    "fontFamily": "Inter",
+    "fontSize": "medium",
+    "spacing": "normal",
+    "showPhoto": true
+  }
+}

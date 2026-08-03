@@ -1,0 +1,105 @@
+{
+  "id": "preset-ats-standard",
+  "title": "CV Optimizado ATS (100% Compatible)",
+  "updatedAt": "2026-08-03T12:00:00.000Z",
+  "personalInfo": {
+    "fullName": "Andrés Felipe Valencia",
+    "jobTitle": "Data Analyst & Business Intelligence Specialist",
+    "email": "andres.valencia@data.com",
+    "phone": "+57 311 555 0192",
+    "location": "Bogotá, Colombia",
+    "website": "",
+    "linkedin": "https://linkedin.com/in/andres-valencia-data",
+    "github": "https://github.com/andres-data",
+    "summary": "Analista de Datos orientado al rendimiento empresarial con 5+ años de experiencia en SQL, Power BI, Python y modelado estadístico. Historial comprobado transformando grandes volúmenes de datos en paneles ejecutivos accionables que aumentaron la eficiencia de ventas en un 32%.",
+    "photoUrl": ""
+  },
+  "experience": [
+    {
+      "id": "exp-1",
+      "company": "Corporación Financiera del Ande",
+      "position": "Analista Senior de Inteligencia de Negocios",
+      "location": "Bogotá",
+      "startDate": "2022-03",
+      "endDate": "",
+      "current": true,
+      "description": "Desarrollo de modelos predictivos y tableros en Power BI para la gerencia de riesgo crediticio.",
+      "highlights": [
+        "Optimicé las consultas SQL reduciendo los tiempos de ejecución de reportes diarios de 45 minutos a 3 minutos.",
+        "Diseñé 12 paneles de control ejecutivos integrando fuentes de datos heterogéneas (Postgres, SAP, Excel).",
+        "Lideré el análisis de churn reduciendo la fuga de clientes de alto valor en un 15%."
+      ]
+    },
+    {
+      "id": "exp-2",
+      "company": "Consultores Analíticos S.A.S.",
+      "position": "Analista de Datos Junior",
+      "location": "Medellín",
+      "startDate": "2019-08",
+      "endDate": "2022-02",
+      "current": false,
+      "description": "Extracción, limpieza y procesamiento ETL de datos para clientes del sector retail.",
+      "highlights": [
+        "Automaticé script de procesamiento de datos en Python evitando 20 horas de trabajo manual semanal.",
+        "Elaboré modelos de segmentación de clientes mediante clustering K-Means."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "id": "edu-1",
+      "institution": "Universidad de los Andes",
+      "degree": "Pregrado en Estadística e Ingeniería Industrial",
+      "fieldOfStudy": "Análisis de Datos & Investigación de Operaciones",
+      "location": "Bogotá",
+      "startDate": "2014-08",
+      "endDate": "2019-06"
+    }
+  ],
+  "skillCategories": [
+    {
+      "id": "cat-1",
+      "name": "Análisis & Lenguajes",
+      "skills": ["SQL", "Python (Pandas, NumPy)", "R", "Power BI", "DAX", "Tableau", "Excel Avanzado"]
+    },
+    {
+      "id": "cat-2",
+      "name": "Bases de Datos & ETL",
+      "skills": ["PostgreSQL", "Snowflake", "ETL Pipelines", "Modelado Dimensional", "Google BigQuery"]
+    }
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "id": "cert-1",
+      "title": "Microsoft Certified: Power BI Data Analyst Associate (PL-300)",
+      "issuer": "Microsoft",
+      "date": "2023-05"
+    }
+  ],
+  "languages": [
+    {
+      "id": "lang-1",
+      "language": "Español",
+      "proficiency": "Nativo"
+    },
+    {
+      "id": "lang-2",
+      "language": "Inglés",
+      "proficiency": "Avanzado"
+    }
+  ],
+  "customSections": [],
+  "targetJobKeywords": ["SQL", "Power BI", "Python", "ETL", "PostgreSQL", "BigQuery", "DAX", "Data Analysis"],
+  "selectedTemplateId": "ats-master",
+  "styleOptions": {
+    "primaryColor": "#16a34a",
+    "secondaryColor": "#334155",
+    "textColor": "#0f172a",
+    "backgroundColor": "#ffffff",
+    "fontFamily": "Roboto",
+    "fontSize": "medium",
+    "spacing": "normal",
+    "showPhoto": false
+  }
+}

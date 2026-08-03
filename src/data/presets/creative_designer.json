@@ -1,0 +1,100 @@
+{
+  "id": "preset-creative-designer",
+  "title": "Diseñador Senior UX/UI & Product Designer",
+  "updatedAt": "2026-08-03T12:00:00.000Z",
+  "personalInfo": {
+    "fullName": "Mateo Sotomayor",
+    "jobTitle": "Lead Product Designer & UX Architect",
+    "email": "mateo.ux@studio.design",
+    "phone": "+57 300 987 6543",
+    "location": "Medellín, Colombia",
+    "website": "https://mateodesign.co",
+    "linkedin": "https://linkedin.com/in/mateo-ux",
+    "github": "https://dribbble.com/mateodesign",
+    "summary": "Diseñador de Productos Digitales con 6+ años creando experiencias de usuario memorables, accesibles y orientadas a resultados. Especialista en Design Systems en Figma, prototipado interactivo, investigación de usuarios (UX Research) y Micro-interacciones.",
+    "photoUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&auto=format&fit=crop&q=80"
+  },
+  "experience": [
+    {
+      "id": "exp-1",
+      "company": "Kreative Labs",
+      "position": "Lead Product Designer",
+      "location": "Medellín, Col",
+      "startDate": "2022-02",
+      "endDate": "",
+      "current": true,
+      "description": "Líder de diseño para aplicaciones móviles bancarias y fintech.",
+      "highlights": [
+        "Creé el Design System multi-marca ahorrando 35% de tiempo de entrega a los desarrolladores.",
+        "Rediseñé el flujo de onboarding móvil aumentando la tasa de conversión en un 42%.",
+        "Conduje más de 50 sesiones de testeo de usabilidad con usuarios reales."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "id": "edu-1",
+      "institution": "Universidad Nacional de Colombia",
+      "degree": "Pregrado en Diseño Industrial & Medios Digitales",
+      "fieldOfStudy": "Diseño Interactivo",
+      "location": "Medellín",
+      "startDate": "2015-01",
+      "endDate": "2019-12"
+    }
+  ],
+  "skillCategories": [
+    {
+      "id": "cat-1",
+      "name": "Diseño & UX",
+      "skills": ["Figma", "Design Systems", "Prototipado", "Wireframing", "UX Research", "Micro-animations", "User Journey"]
+    },
+    {
+      "id": "cat-2",
+      "name": "Herramientas & Tech",
+      "skills": ["Framer", "Adobe CC", "HTML/CSS", "Spline 3D", "Lottie", "Usability Testing"]
+    }
+  ],
+  "projects": [
+    {
+      "id": "proj-1",
+      "name": "Neobank Mobile App Design",
+      "description": "Rediseño completo de interfaz para banca digital accesible con modo oscuro y tarjetas virtuales 3D.",
+      "technologies": ["Figma", "Framer", "Spline"],
+      "link": "https://behance.net/mateo-ux",
+      "role": "Lead Designer"
+    }
+  ],
+  "certifications": [
+    {
+      "id": "cert-1",
+      "title": "Google UX Design Professional Certificate",
+      "issuer": "Coursera / Google",
+      "date": "2021-06"
+    }
+  ],
+  "languages": [
+    {
+      "id": "lang-1",
+      "language": "Español",
+      "proficiency": "Nativo"
+    },
+    {
+      "id": "lang-2",
+      "language": "Inglés",
+      "proficiency": "Avanzado"
+    }
+  ],
+  "customSections": [],
+  "targetJobKeywords": ["Figma", "UX/UI", "Product Design", "Design System", "Wireframing", "Prototyping"],
+  "selectedTemplateId": "creative-minimal",
+  "styleOptions": {
+    "primaryColor": "#0d9488",
+    "secondaryColor": "#0f766e",
+    "textColor": "#0f172a",
+    "backgroundColor": "#ffffff",
+    "fontFamily": "Outfit",
+    "fontSize": "medium",
+    "spacing": "normal",
+    "showPhoto": true
+  }
+}

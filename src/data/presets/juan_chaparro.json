@@ -1,0 +1,175 @@
+{
+  "id": "preset-juan-chaparro",
+  "title": "CV Juan Diego Chaparro - Backend Developer .NET",
+  "updatedAt": "2026-08-03T14:25:00.000Z",
+  "personalInfo": {
+    "fullName": "Juan Diego Chaparro",
+    "jobTitle": "Backend Developer | .NET",
+    "email": "juanchaparro729@gmail.com",
+    "phone": "3213994319",
+    "location": "Colombia",
+    "website": "",
+    "linkedin": "https://linkedin.com/in/juan-chaparro-dev",
+    "github": "https://github.com/Lively729",
+    "summary": "Backend Developer especializado en el ecosistema .NET (C#) con experiencia en arquitectura de microservicios y metodologías ágiles (Scrum). Enfocado en el desarrollo de servicios escalables, implementación de caché con Redis y pruebas unitarias con NUnit. Destacado en la optimización de procesos y la entrega de software empresarial utilizando SQL Server y tecnologías modernas como Blazor, Razor y Vue.js.",
+    "photoUrl": ""
+  },
+  "experience": [
+    {
+      "id": "exp-bext",
+      "company": "Bext Technologies",
+      "position": "Backend Developer & Scrum Master",
+      "location": "Colombia",
+      "startDate": "2024-01",
+      "endDate": "2025-12",
+      "current": false,
+      "description": "Desarrollo de microservicios en .NET para el sector salud y gestión ágil de equipos con metodología Scrum.",
+      "highlights": [
+        "Liderazgo Ágil: Gestión de ceremonias Scrum (Daily, Planning, Retrospective) y resolución de bloqueos del equipo.",
+        "Arquitectura: Desarrollo de microservicios con .NET C# para el sector salud, garantizando alta escalabilidad.",
+        "DevOps & Docker: Implementación de contenedores con Docker para emular entornos de Redis y Azurite (Azure Blob Storage) localmente.",
+        "Test Automation: Automatización de flujos de API mediante Postman para validación de despliegues en entornos Dev, Pre-prod y Prod.",
+        "Calidad de Software: Ejecución de pruebas unitarias con NUnit para asegurar la estabilidad del software."
+      ]
+    },
+    {
+      "id": "exp-courierbox",
+      "company": "Courierbox Colombia",
+      "position": "Jr Developer",
+      "location": "Colombia",
+      "startDate": "2024-01",
+      "endDate": "2025-12",
+      "current": false,
+      "description": "Desarrollo web y gestión de datos relacionales para aplicaciones empresariales de logística.",
+      "highlights": [
+        "Desarrollo Web: Creación y mantenimiento de aplicaciones empresariales con Blazor, Razor y C#.",
+        "Frontend: Diseño de interfaces dinámicas utilizando JavaScript, HTML y CSS.",
+        "Bases de Datos: Administración y gestión de datos relacionales en SQL Server."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "id": "edu-uniminuto",
+      "institution": "Corporación Universitaria Uniminuto",
+      "degree": "Ingeniería de Sistemas",
+      "fieldOfStudy": "Ingeniería de Software & Sistemas",
+      "location": "Colombia",
+      "startDate": "2024-01",
+      "endDate": "Presente",
+      "gpa": "",
+      "achievements": ["7mo semestre en curso"]
+    },
+    {
+      "id": "edu-sena",
+      "institution": "SENA (Servicio Nacional de Aprendizaje)",
+      "degree": "Técnico en Desarrollo de Software",
+      "fieldOfStudy": "Desarrollo de Software",
+      "location": "Colombia",
+      "startDate": "2023-01",
+      "endDate": "2024-12"
+    }
+  ],
+  "skillCategories": [
+    {
+      "id": "cat-backend",
+      "name": "Lenguajes & Backend",
+      "skills": [
+        "C# (.NET 6/8/9)",
+        "SQL (SQL Server, MySQL)",
+        "Python (Básico)",
+        "PHP (Intermedio)",
+        "Bash / PowerShell",
+        "JavaScript (Básico)",
+        "HTML5 y CSS3 (Avanzado)"
+      ]
+    },
+    {
+      "id": "cat-arch",
+      "name": "Arquitectura & Web",
+      "skills": [
+        "Microservicios",
+        "ASP.NET Core",
+        "Blazor / Razor",
+        "REST APIs",
+        "Vue.js"
+      ]
+    },
+    {
+      "id": "cat-devops",
+      "name": "DevOps, Cloud & Testing",
+      "skills": [
+        "Docker CLI / Compose",
+        "Redis (Cache)",
+        "Azure Blob Storage (Azurite)",
+        "Azure DevOps",
+        "Postman / Newman",
+        "Git / GitHub",
+        "Pruebas unitarias (NUnit)"
+      ]
+    },
+    {
+      "id": "cat-agile",
+      "name": "Metodologías & Documentación",
+      "skills": [
+        "Metodología AGILE / Scrum Master",
+        "Swagger / OpenAPI",
+        "Doxygen (Manuales técnicos)"
+      ]
+    }
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "id": "cert-google",
+      "title": "Google Cybersecurity Certificate",
+      "issuer": "Coursera",
+      "date": "2026"
+    },
+    {
+      "id": "cert-platzi",
+      "title": "Backend Development con C# & .NET",
+      "issuer": "Platzi",
+      "date": "2025"
+    }
+  ],
+  "languages": [
+    {
+      "id": "lang-es",
+      "language": "Español",
+      "proficiency": "Nativo"
+    },
+    {
+      "id": "lang-en",
+      "language": "Inglés",
+      "proficiency": "Intermedio"
+    }
+  ],
+  "customSections": [],
+  "targetJobKeywords": [
+    "C#",
+    ".NET",
+    "Backend",
+    "Microservicios",
+    "SQL Server",
+    "Redis",
+    "Docker",
+    "NUnit",
+    "Blazor",
+    "Scrum",
+    "REST API",
+    "Azure"
+  ],
+  "selectedTemplateId": "modern-tech",
+  "styleOptions": {
+    "primaryColor": "#2563eb",
+    "secondaryColor": "#1e293b",
+    "textColor": "#0f172a",
+    "backgroundColor": "#ffffff",
+    "fontFamily": "Inter",
+    "fontSize": "medium",
+    "spacing": "normal",
+    "showPhoto": true,
+    "pageSize": "continuous"
+  }
+}
